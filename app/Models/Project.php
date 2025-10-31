@@ -1,0 +1,33 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Project extends Model
+{
+    protected $fillable = [
+        'title',
+        'description',
+        'images',
+        'brochure',
+        'is_featured',
+        'is_completed',
+        'is_ongoing',
+        'location',
+        'features_amenities',
+        'bedrooms',
+        'bathrooms',
+        'sqft',
+        'year_built',
+        'property_type',
+    ];
+
+    protected $casts = [
+        'images' => 'array',
+        'features_amenities' => 'array',
+        'is_featured' => 'boolean',
+        'is_completed' => 'boolean',
+        'is_ongoing' => 'boolean',
+    ];
+}
